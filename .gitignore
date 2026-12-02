@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+/tests/
+
+# Download the data archives separately from the research-data deposit.
+/datasets/*/*.npz
+/datasets/*/*.rows.csv
+/runs/
+/results/
+/Holmes/datasets/
+/Holmes/checkpoints/
+/Holmes/results/

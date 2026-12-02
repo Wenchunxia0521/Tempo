@@ -1,0 +1,19 @@
+# Tempo, Holmes, and baseline runtime
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+scipy
+tqdm
+einops
+timm
+pytorch-metric-learning
+captum
+
+# CountMamba CUDA dependencies (Linux, including WSL with CUDA support).
+# Install a compatible CUDA-enabled PyTorch before installing these packages.
+causal-conv1d==1.4.0; sys_platform == "linux"
+mamba-ssm==2.2.2; sys_platform == "linux"
+ninja; sys_platform == "linux"
+packaging
